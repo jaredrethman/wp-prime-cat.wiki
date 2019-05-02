@@ -17,7 +17,3 @@ A WordPress plugin for handling Primary Category assignment of all post types th
 * Post Types wanting to make use of PrimeCats will need to set 2 arguments when registering post_types:
   * Have taxonomy set to category - `'taxonomy' => ['category']`
   * Have custom fields support -  `'supports' => ['custom-fields']`
-
-## Wiki:
-* [Component](https://bitbucket.org/jared-rethman/wp-prime-cat/wiki/Component) - User Interface.
-* [Documentation](https://bitbucket.org/jared-rethman/wp-prime-cat/wiki/Documentation) - Plugin Usage.
