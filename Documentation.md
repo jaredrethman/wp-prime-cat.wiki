@@ -34,7 +34,7 @@ endwhile;
 
 PrimeCat offers various utility functions for managing PrimeCat retrieval and detection.
 
-## [get_prime_cat()](https://bitbucket.org/jared-rethman/wp-prime-cat/src/master/includes/functions.php#lines-19)
+## get_prime_cat()
 
 **Usage:**
 ```
@@ -54,7 +54,7 @@ Main function for retrieving Prime Categories associated to the current global `
 
 ---
 
-## [has_prime_cat()](https://bitbucket.org/jared-rethman/wp-prime-cat/src/master/includes/functions.php#lines-56)
+## has_prime_cat()
 
 **Usage:**
 ```
@@ -74,7 +74,7 @@ Conditional function for detecting PrimeCat support for current global `$post`.
 
 ---
 
-## [get_prime_cat_id()](https://bitbucket.org/jared-rethman/wp-prime-cat/src/master/includes/functions.php#lines-64)
+## get_prime_cat_id()
 
 **Usage:**
 ```
